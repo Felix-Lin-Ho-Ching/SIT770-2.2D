@@ -1,0 +1,613 @@
+example_id,evaluation,test_topic,statement,true_label,true_binary
+2108,random_split_sample,mixed,Mitt Romney received exactly zero votes in at least 12 Cuyahoga County precincts.,real,0
+3522,random_split_sample,mixed,Ohio companies export more goods and services globally than 41 other states.,real,0
+4309,random_split_sample,mixed,Says Ron Paul insisted FEMA should be shut down.,real,0
+3779,random_split_sample,mixed,The Republicans have repeatedly said that they agree with 80 percent of what's in our bill.,real,0
+2628,random_split_sample,mixed,"Says Patrick Murphy embellished, according to reports, his University of Miami academic achievement.",real,0
+425,random_split_sample,mixed,"Jeff Greene only moved from California to Florida in the last two years. In fact, he would not legally be allowed to run for any other statewide office because he has not lived here long enough to meet the residency requirement.",real,0
+206,random_split_sample,mixed,"There was a Gallup poll in Egypt last year, and 70 percent of Egyptians dont want our money.",real,0
+1080,random_split_sample,mixed,Kathryn Starkey only attended half of those meetings.,real,0
+1238,random_split_sample,mixed,"Says Texas state funds were spent on a TV series on spouses cheating on their wives, kind of glorifying the act of cheating.",real,0
+3912,random_split_sample,mixed,"McCain ""said he was 'stumped' when asked whether contraceptives help stop the spread of HIV.""",real,0
+2512,random_split_sample,mixed,"Under Hosni Mubaraks rule, Egypt received more American dollars than any country besides Israel.",real,0
+4275,random_split_sample,mixed,Sixty-four percent of Americans support the Arizona immigration law.,real,0
+1622,random_split_sample,mixed,"He admits he still doesn't know how to use a computer, can't send an e-mail.",real,0
+993,random_split_sample,mixed,"Doctors, nurses, hospitals, even the pharmaceutical industry, (and) AARP say that health reform makes sense to do.",real,0
+2968,random_split_sample,mixed,"If the government shuts down, all military personnel will continue to serve and accrue pay but will not actually be paid until appropriations are available.",real,0
+4659,random_split_sample,mixed,"The United States of America, right now, has the strongest, most durable economy in the world.",real,0
+41,random_split_sample,mixed,"Says Secretary of State John Kerry, when he was a senator, flew to Managua and met with a communist dictator there, Daniel Ortega, and accused the Reagan administration of engaging in terrorism.",real,0
+1888,random_split_sample,mixed,"There are 3.6 million jobs sitting vacant, in part because there arent enough qualified applicants to fill them.",real,0
+1046,random_split_sample,mixed,My property taxes went down largely because my technical college portion went down 35.5% because of the money we put in at state.,real,0
+1744,random_split_sample,mixed,More women were killed by their husbands or boyfriends since Sept. 11 than all the Americans who were killed by 9/11 or in Afghanistan and Iraq.,real,0
+662,random_split_sample,mixed,The vast majority of people in this country are keeping their (health insurance) plan.,real,0
+2213,random_split_sample,mixed,Says a university survey concluded his Massachusetts administration had more women in senior leadership positions than any other state in America.,real,0
+3893,random_split_sample,mixed,Mitt Romney has proposed cutting his own taxes while raising them on 18 million working families.,real,0
+2804,random_split_sample,mixed,Says David Vitter answered a prostitutes call minutes after he skipped a vote honoring 28 soldiers who gave their lives in defense of our freedom.,real,0
+855,random_split_sample,mixed,"When Social Security was passed, there were all kinds of lawsuits, just as there have been in the legal battle over the new health care law.",real,0
+4224,random_split_sample,mixed,Says John Bolton supported the Iraq War and said last year thatI still think the decision to overthrow Saddam was correct.,real,0
+2,random_split_sample,mixed,The Chicago Bears have had more starting quarterbacks in the last 10 years than the total number of tenured (UW) faculty fired during the last two decades.,real,0
+1431,random_split_sample,mixed,Says Gov. Scott Walker cut aid to local schools despite campaigning on trying to restore two-thirds state funding for education,real,0
+3176,random_split_sample,mixed,"When we had a conservative Republican president we were losing 750,000 jobs a month.",real,0
+1049,random_split_sample,mixed,Says she is the subject of 60 books.,real,0
+4746,random_split_sample,mixed,Says the last non-partisan commission to improve the voting experience in America concluded that #VoterID was necessary.,real,0
+1513,random_split_sample,mixed,It turns out that Texas has an $18 billion budget shortfall and cant afford its new science textbooks.,real,0
+4753,random_split_sample,mixed,"Says that under a new program jail ""time for non-violent, mentally ill offenders has been reduced by 50 percent.""",real,0
+4620,random_split_sample,mixed,"The 1990s were a time of prosperity. We created more than 22-million new jobs, moved 8-million people out of poverty, and turned our economy around.",real,0
+2577,random_split_sample,mixed,In Cuyahoga County ... 56 percent of weekend voters in 2008 were African American while adult African Americans comprise 28 percent of the county population.,real,0
+1871,random_split_sample,mixed,There are polls showing right now that the American people for the most part think its a bad idea to provide tax cuts to the wealthy.,real,0
+2853,random_split_sample,mixed,"Many state and federal agencies have such navigators involved in helping folks maneuver through the often complex processes associated with filing benefits claims, for example -- even buying health insurance.",real,0
+4058,random_split_sample,mixed,Foreign aid makes up about 1 percent of our entire budget.,real,0
+514,random_split_sample,mixed,"Fireworks have never been safer, and their use continues to increase each year.",real,0
+1859,random_split_sample,mixed,"Under Scott Walker, right now, were 46th in the country in terms of new businesses started.",real,0
+1183,random_split_sample,mixed,Trump Management was charged with discriminating against African-Americans and breaking federal law.,real,0
+2436,random_split_sample,mixed,"In 1998, nearly half of Floridas fourth-graders were functionally illiterate. Today, 72% of them can read.",real,0
+4098,random_split_sample,mixed,"Over the past five years, the American automobile industry has created about 500,000 new jobs.",real,0
+1365,random_split_sample,mixed,Knopp says he upheld a campaign promise not to join the Public Employees Retirement System (PERS).,real,0
+212,random_split_sample,mixed,Says Republican Sen. John McCain won more votes for president in Cuyahoga County in the 2008 general election than he did in seven states.,real,0
+3392,random_split_sample,mixed,Manufacturing wages today in America on a per-hour basis are actually a bit lower than average wages in the economy as a whole.,real,0
+2847,random_split_sample,mixed,Two-thirds of our economy is a consumer economy.,real,0
+4097,random_split_sample,mixed,There is a situation in this country where youre nearing 50 percent of people who dont even pay income taxes.,real,0
+1630,random_split_sample,mixed,"Every taxpayer owes about $130,000 to pay off the national debt.",real,0
+1482,random_split_sample,mixed,"Rick Scott's former health care company, Columbia/HCA, committed ""fraud.""",real,0
+301,random_split_sample,mixed,"More than any Republican governor in the 2014 elections, I took a higher percentage of the Republican voteand yet I also carried independents by 12 points.",real,0
+846,random_split_sample,mixed,Says Newt Gingrichs contract was with the lobbyists at Freddie Mac.,real,0
+4168,random_split_sample,mixed,Says that to drive the length of the newly drawn 15th District youd find yourself on the road as long as it would take to drive from Columbus to Niagara Falls.,real,0
+3408,random_split_sample,mixed,Even high estimates for an early draft of the health care plan are less than the $1.8 trillion cost of the Bush tax cuts.,real,0
+2525,random_split_sample,mixed,There are more members of the U.S. Senate than the number of WI families who would benefit from GOP estate tax break.,real,0
+3773,random_split_sample,mixed,"A fairly limited number of people, 25 million to 30 million, will be allowed to access a national health insurance exchange.",real,0
+1722,random_split_sample,mixed,"Every month, another 50,000 U.S.-born Hispanics turn 18 and become eligible to vote.",real,0
+3177,random_split_sample,mixed,"After one year, Tennessees students made their biggest single-year jump in achievement ever recorded in the state.",real,0
+4423,random_split_sample,mixed,"John McCain ""has not led on nonproliferation issues when he had the chance in the Senate.""",real,0
+2784,random_split_sample,mixed,Nathan Deal saved the HOPE scholarship program.,real,0
+1390,random_split_sample,mixed,While I was mayor of the city of Providence we had the lowest crime rate in 30 years.,real,0
+4305,random_split_sample,mixed,"In Austin, Ive got half-a-dozen or more schools on a list to be closed one of which I presented a federal blue-ribbon award to for excellence. And several hundred school personnel on the list for possible terminations.",real,0
+2180,random_split_sample,mixed,"In Hawaii, ""they don't have a history of throwing incumbents out of office.""",real,0
+2877,random_split_sample,mixed,Laurie Monnes Anderson voted to let violent criminals out of jail early.,real,0
+3149,random_split_sample,mixed,"Says she was the the only Democrat who voted against the Wall Street bailout.""",real,0
+3041,random_split_sample,mixed,We cut property taxes for seniors and our middle class.,real,0
+579,random_split_sample,mixed,Says King Street Patriots held a fundraiser featuring an author who believes that registering the poor to vote is un-American.,real,0
+3543,random_split_sample,mixed,The United States (is) the largest provider of humanitarian assistance to displaced persons and refugees.,real,0
+2959,random_split_sample,mixed,(The Opportunity Scholarship Act) would be funded directly from public school budgets. So it would absolutely take money out of the public school system to transfer to private and religious schools.,real,0
+1227,random_split_sample,mixed,"Has created 60,000 net new jobs since taking office.",real,0
+3113,random_split_sample,mixed,The failings in our civil service are encouraged by a system that makes it very difficult to fire someone even for gross misconduct.,real,0
+4773,random_split_sample,mixed,"In Iraq, violence is down to an all-time low since the start of the war.",real,0
+2672,random_split_sample,mixed,Mitt Romney says the next president doesn't need foreign policy experience.,real,0
+4373,random_split_sample,mixed,Says the unemployment rate for college graduates is 4.4 percent and over 10 percent for noncollege-educated.,real,0
+2595,random_split_sample,mixed,"Goldman Sachs was Barack Obama's ""No. 1 private contributor.""",real,0
+4467,random_split_sample,mixed,"The Clinton Foundation is a charity where President and Secretary Clinton and their daughter, they take no salary, they get no money from it, they take no personal benefit from it.",real,0
+4395,random_split_sample,mixed,Providence has the lowest crime rate in three decades.,real,0
+1483,random_split_sample,mixed,"We have almost 68,000 Georgia students who are required by law to attend a chronically failing school.",real,0
+701,random_split_sample,mixed,"If you tried to pay out $1 trillion by handing it out at $1 per second, it would take more than 31,000 years.",real,0
+3094,random_split_sample,mixed,Says Donald Trump wants to get rid of the federal minimum wage.,real,0
+2710,random_split_sample,mixed,Barack Obamas health care bill is nothing new. Mitt Romney signed one just like it four years before.,real,0
+2715,random_split_sample,mixed,Health care is the greatest contribution to spending increases in the state budget.,real,0
+3979,random_split_sample,mixed,"Between 2000 and 2006, health insurance company profits quadrupled.",real,0
+3515,random_split_sample,mixed,No one in the country has ever built a brand new sports facility and created this kind of development at the same time.,real,0
+2089,random_split_sample,mixed,The highest economic growth decade was the 1960s. Income tax rates were 90 percent.,real,0
+3886,random_split_sample,mixed,The cost of the food stamp program is at an all-time high.,real,0
+3312,random_split_sample,mixed,A test last month at the MAX station at 162nd Avenue and East Burnside saw crime down 41 percent compared with December 2009,real,0
+3276,random_split_sample,mixed,Says Ronald Reagan reversed his worlds largest tax cut and raised taxes when revenues did not match the expectations.,real,0
+610,random_split_sample,mixed,Says he represents or has represented about half the San Antonio-rooted district in which he seeks election.,real,0
+1903,random_split_sample,mixed,"Says that when he first ran for office in the late 1980s, there were still folks who didnt have phone service. Soon Id helped ensure that everyone in North Florida could access a dial tone.",real,0
+2312,random_split_sample,mixed,Kelly Ayotte voted to give big oil more than $20 billion in tax breaks.,real,0
+1354,random_split_sample,mixed,A majority of the American people opposed the health care law when it was signed and still oppose it today.,real,0
+482,random_split_sample,mixed,"Hospitals, doctors, MRIs, surgeries and so forth are more extensively used and far more expensive in this country than they are in many other countries.''	health-care	mitt-romney	Former governor	Massachusetts	republican	34	32	58	33	19	a Fox News Sunday interview
+9874.json	barely-true	Obamacare cuts seniors Medicare.	health-care,medicare	ed-gillespie	Republican strategist	Washington, D.C.	republican	2	3	2	2	1	a campaign email.
+3072.json	mostly-true	The refusal of many federal employees to fly coach costs taxpayers $146 million annually.	government-efficiency,transparency	newsmax	Magazine and website	Florida	none	0	0	0	1	0	an e-mail solicitation
+2436.json	mostly-true	Florida spends more than $300 million a year just on children repeating pre-K through 3rd grade.	education	alex-sink		Florida	democrat	1	2	2	4	0	figures cites on campaign website
+9721.json	true	Milwaukee County Sheriff David A. Clarke Jr. advised citizens to point that barrel center mass and pull the trigger because 911 is not our best option.	crime,criminal-justice,guns,legal-issues	greater-wisconsin-political-fund		Wisconsin	none	3	3	3	1	1	a campaign TV ad
+3627.json	false	Almost 37 percent of the total income from Planned Parenthood is from abortions.	abortion	ronald-renuart	State Representative	Florida	republican	0	1	0	0	0	comments during a committee hearing
+11900.json	half-true	The United States has the highest rate of childhood poverty of almost any major country on Earth.	children,poverty	bernie-s	U.S. Senator	Vermont	independent	18	12	22	41	0	comments during the PBS Democratic debate
+4611.json	true	Under Governor Almond the RI DMV had a program that allowed undocumented [people to] use their Personal Tax Identification Number . . . to apply [for] and receive a RI drivers license.	civil-rights,homeland-security,immigration,public-safety,transportation,workers	david-quiroa	prresident, Guatemalan-American Alliance of Rhode Island	Rhode Island	newsmaker	0	0	0	0	0	a news release
+3168.json	pants-fire	Illegal aliens cost the state of Rhode Island $400 million a year.	census,crime,education,health-care,immigration,state-budget,taxes	terry-gorman	President, Rhode Islanders for Immigration Law Enforcement	Rhode Island	newsmaker	1	0	0	0	1	a radio interview
+6832.json	pants-fire	Says Eric Cantor voted to assure Congress would be paid if the government shut down and against guaranteeing troops would be paid.	congressional-rules,federal-budget,military	wayne-powell	lawyer	Virginia	democrat	1	1	0	0	1	a debate.
+5893.json	mostly-true	If Congress froze the current spending level and then cut it by 2 percent annually, we could balance the budget in five years.	deficit,federal-budget	jamie-radtke		Virginia	republican	1	1	1	2	0	a statement
+3304.json	true	Every (Wisconsin) legislator that votes for this bill will have to give up the same amount of pay as other state employees.	labor,state-budget	jeff-fitzgerald	Incoming speaker of state Assembly	Wisconsin	republican	2	0	1	2	2	an interview on the Fox News Channel
+1638.json	half-true	Marco Rubio controlled funds that out of the $600,000 that were raised, only $4,000 went to candidates to try to improve their chances to be elected to office.""",real,0
+3072,random_split_sample,mixed,Our economy actually shrank during the last three months of 2012.,real,0
+509,random_split_sample,mixed,Only 50 percent of students from Milwaukee public high schools go on to a two-or four-year college.,real,0
+1480,random_split_sample,mixed,Senator McCain voted against the Bush tax cuts. Now he's for them.,real,0
+3810,random_split_sample,mixed,"In Wisconsin, a second arrest for carrying pot is a felony, but a second or subsequent arrest for carrying a gun illegally is a misdemeanor.",real,0
+1692,random_split_sample,mixed,Productivity has risen 18 percent ...yet wages have stayed flat... There are 5-million more people in poverty here in our country than there were in 2000.,real,0
+4167,random_split_sample,mixed,Says Donald Trump won more counties than any candidate on our side since Ronald Reagan.,real,0
+1653,random_split_sample,mixed,"A far different picture from the prior eight years, which saw 115 increases in taxes and fees.",real,0
+2460,random_split_sample,mixed,The 2011 Legislature did not cut Texas public school funding.,fake,1
+925,random_split_sample,mixed,"When those restrictions expire (in the Iran nuclear deal), Iran will have an industrial-size military nuclear capability ready to go.",fake,1
+1860,random_split_sample,mixed,"We have 93 million people out of work. They look for jobs, they give up, and all of a sudden, statistically, theyre considered employed.",fake,1
+2056,random_split_sample,mixed,Says signers of recall petitions against Wisconsin Gov. Scott Walker are at risk because of newly discovered provisions in state law.,fake,1
+4554,random_split_sample,mixed,Wisconsin law says all recall petition signers must sign in the presence of another person.,fake,1
+494,random_split_sample,mixed,I dont know anything about David Duke.,fake,1
+2409,random_split_sample,mixed,There was serious voter fraud in Virginia.,fake,1
+690,random_split_sample,mixed,Were only inches away from no longer being a free economy.,fake,1
+1833,random_split_sample,mixed,"Health proposal would create a ""40% tax on health care benefits of middle-class workers.""",fake,1
+976,random_split_sample,mixed,"Says Lee Leffingwell has been mayor of Austin, Texas for about as long as Sarah Palin was governor of Alaska.",fake,1
+2799,random_split_sample,mixed,"As Secretary of State, Hillary Clinton laundered money to Bill Clinton through Laureate Education, while Bill Clinton was an honorary chairman of the group.",fake,1
+1891,random_split_sample,mixed,Says Donald Trump is going to go out and carpet bomb the Middle East.,fake,1
+3023,random_split_sample,mixed,"Says (t)his 12 year council Seat-warmer has never chaired, vice chaired, or led a single Council committee meeting.",fake,1
+323,random_split_sample,mixed,Says Merrick Garland authored an opinion that resulted in the release of 17 Guantanamo Bay prisoners who were part of a group of violent Islamist extremists the State Department had designated as terrorists.,fake,1
+2479,random_split_sample,mixed,"Obamacare is so flat-out unpopular, that even the Obama administration chose to reject part of Obamacare last Friday, when they tried to throw out the CLASS Act, which is the long-term care function.",fake,1
+3911,random_split_sample,mixed,"The photonics bill that was sponsored in Congress and written, was written by Congressman Tom Reed, not Congresswoman Louise Slaughter.",fake,1
+3619,random_split_sample,mixed,TheAffordable Care Actalters the sensible doctor-patient-relationship-centered health care program ... we see today.,fake,1
+1529,random_split_sample,mixed,Says Edward Snowden could have gotten all of the protections of being a whistleblower.,fake,1
+2632,random_split_sample,mixed,Says Marco Rubio endorsed Obamacare for his own family.,fake,1
+4602,random_split_sample,mixed,"Through the Clinton Foundation, the Clintons are now worth in excess of $100 million.",fake,1
+4531,random_split_sample,mixed,Says there is an upcoming vote to preserve benefits of Texas homestead exemption for seniors and the disabled.,fake,1
+1057,random_split_sample,mixed,Says Texas has the most uninsured people of any state -- 6 million.,fake,1
+761,random_split_sample,mixed,Wisconsin is not walking away from a dime in federal funds by rejecting the Obamacare Medicaid expansion.,fake,1
+1167,random_split_sample,mixed,Schools in some states are spending up to 100 days a year doing test-prep or actual testing.,fake,1
+4009,random_split_sample,mixed,Says Obama policies contributed to gas prices rising from $1.89 in January 2009 to $3.51 today.,fake,1
+739,random_split_sample,mixed,President Barack Obama ordered our military to enlist illegal aliens.,fake,1
+360,random_split_sample,mixed,"Ever wonder why no one ever came forward from Obamas past, saying they knew him, attended school with him, was his friend, etc.? Not one person has ever come forward from his past.",fake,1
+2900,random_split_sample,mixed,"Obamacare-caused paperwork will annually absorb 190 million hours or more--and Mount Rushmore could be built 1,547 times over with the paperwork.",fake,1
+3045,random_split_sample,mixed,Nancy Pelosi wants a Windfall Tax on Retirement Income.,fake,1
+3860,random_split_sample,mixed,"As a result of Obamacare, California seniors face benefit cuts of over $1,700.",fake,1
+3,random_split_sample,mixed,Jim Dunnam has not lived in the district he represents for years now.,fake,1
+4266,random_split_sample,mixed,His true name is Barak Hussein Muhammed Obama.,fake,1
+4612,random_split_sample,mixed,"Says McCain was a ""Hanoi Hilton songbird"" who collaborated with the enemy.",fake,1
+3224,random_split_sample,mixed,"RNC version of a Hillary Clinton valentine: ""Roses are red, violets are blue, I'll raise your taxes and there is nothing you can do.""",fake,1
+776,random_split_sample,mixed,The only budget Ted Cruz ever voted for in his time in the Senate is a budget that cut defense spending by more than Barack Obama proposes we cut it.,fake,1
+3512,random_split_sample,mixed,"Under Barack Obama, the fewest number of adults are working since Jimmy Carters presidency.",fake,1
+3042,random_split_sample,mixed,Eight million Americans have dropped out of the work force since (Barack) Obama became president. ... The real unemployment rate is 19 percent.,fake,1
+4679,random_split_sample,mixed,"Texas high school graduation rate went from 27th in the country in 2002, to second highest in the country in 2013.",fake,1
+2594,random_split_sample,mixed,Marco Rubio says Solo Ingles (English only).,fake,1
+4583,random_split_sample,mixed,Says U.S. Senate opponent Tommy Thompson favors raising taxes on small businesses.,fake,1
+3966,random_split_sample,mixed,Bernie Sanders admits he is a Democratic Socialist. Nazis were Democratic Socialists.,fake,1
+3332,random_split_sample,mixed,"If we went back to the obesity rates that existed in 1980, that would save the Medicare system a trillion dollars.",fake,1
+2511,random_split_sample,mixed,[Hillary Clinton]s not trusted -- virtually at all.,fake,1
+1004,random_split_sample,mixed,The 2011-13 state budget cuts overall funding for public schools by $1.6 billion,fake,1
+4524,random_split_sample,mixed,"Sources show (Connie) Mack as a resident of California, living with his wife in Palm Springs.",fake,1
+4066,random_split_sample,mixed,"Says unemployment in Trenton is twice as much as what we see in every other area of the state and, as a result, we have seen an increase in crime.",fake,1
+3061,random_split_sample,mixed,This president ... could have gotten crippling sanctions against Iran. He did not.,fake,1
+585,random_split_sample,mixed,Currently we have some 40-45% of Americans who are not paying any taxes.,fake,1
+1971,random_split_sample,mixed,Eric Cantor voted to fully fund Obamacare in October.,fake,1
+2714,random_split_sample,mixed,President Obama came to Ohio 12 times to try to defeat me and guess what? He didnt win.,fake,1
+4543,random_split_sample,mixed,"After the attack on a U.S. diplomatic mission in Benghazi,Libya,the ambassadors body was dragged through the street.",fake,1
+4481,random_split_sample,mixed,Rhode Islands unemployment insurance system is the most expensive such system in the country.,fake,1
+2648,random_split_sample,mixed,"One of the most troubling aspects of the Rubio-Schumer Gang of Eight bill was that it gave President Obama blanket authority to admit refugees, including Syrian refugees, without mandating any background checks whatsoever.",fake,1
+4580,random_split_sample,mixed,"This town (Wilmington, Ohio) hasnt taken any money from the government. They dont want any money from the government.",fake,1
+3949,random_split_sample,mixed,Obama tells Russia that hell turn over Americas defense system to them if re-elected.,fake,1
+4406,random_split_sample,mixed,"Neville Chamberlain told the British people: Accept the Nazis. Yes, they will dominate the continent of Europe, but that is not our problem. Lets appease them. Why? Because it cant be done. We cannot possibly stand against them.",fake,1
+705,random_split_sample,mixed,The biggest contribution behind a decrease in U.S. unemployment was 1.2 million people leaving the workforce,fake,1
+4229,random_split_sample,mixed,Says Texas school systems lose 45 days a year on testing.,fake,1
+3293,random_split_sample,mixed,Says President Barack Obama wants to raise the lowest (income) tax rate from 10 to 15 percent.,fake,1
+3503,random_split_sample,mixed,"Says the fertilizer plant that exploded in West, Texas,had not been inspected by the state of Texas since 2006.",fake,1
+267,random_split_sample,mixed,"In Ohio, we invested in our children, raising school funding by 5.5 percent in the last budget.",fake,1
+868,random_split_sample,mixed,ISIS is running through a border made porous by Barack Obamas policies.,fake,1
+3734,random_split_sample,mixed,"It took Obama six months to pick out a family dog, but he's cramming health care reform down the country's throat in a fraction of that time.",fake,1
+2014,random_split_sample,mixed,"Our most important work has been creating and retaining almost 55,000 Ohio jobs.",fake,1
+3895,random_split_sample,mixed,"Obama says his health care plan is ""universal.""",fake,1
+458,random_split_sample,mixed,10 cents on thedollar from the Clinton Foundation goes to charitable causes.,fake,1
+2568,random_split_sample,mixed,U.S. Senate candidate Jack Kingston spent our tax dollars on thousands of wasteful earmarks.,fake,1
+2434,random_split_sample,mixed,"Senate Bill 1070, simply, just mirrors federal law.",fake,1
+2646,random_split_sample,mixed,(Jack Kingston) had more earmarks at one time than every member of the Georgia delegation put together.,fake,1
+46,random_split_sample,mixed,Say Oregon Reps. Peter DeFazio and Earl Blumenauer are socialists who are openly serving in the U.S. Congress.,fake,1
+3095,random_split_sample,mixed,A million Democrats deserted (Howard Deans) party and joined my party because of Donald Trump in Ohio this year.,fake,1
+3633,random_split_sample,mixed,Says Williamson County District Attorney John Bradley reduces 36 percent of felonies to misdemeanors and hands them off to her.,fake,1
+3965,random_split_sample,mixed,"The reality is, with a $2 trillion-a-year health care budget, we're spending more on health care, nearly 17 percent of our gross domestic product, versus 3.8 percent of GDP on the entire military budget.",fake,1
+818,random_split_sample,mixed,Says Texas has the nations most uninsured residents.,fake,1
+752,random_split_sample,mixed,[T]he Georgia Dome has returned $10 billion in economic impact to the state of Georgia.,fake,1
+1911,random_split_sample,mixed,"Says Barack Obama said, If we keep talking about the economy, were going to lose.",fake,1
+912,random_split_sample,mixed,"With Obamacare,You have no options ..you cant get competitive bidding.",fake,1
+4769,random_split_sample,mixed,"Says, Yet in Salem they have traditionally waited until the money is almost gone to pay for the most important things in our states budget.",fake,1
+2542,random_split_sample,mixed,The health care law includes tort reform.,fake,1
+75,random_split_sample,mixed,Close to 30% of our federal prison population consists of illegal immigrants.,fake,1
+1295,random_split_sample,mixed,"No Republicans voted for recent hikes in the income tax, payroll tax, capital gains tax, dividend tax and estate tax. These taxes were all passed under Obamacare.",fake,1
+3548,random_split_sample,mixed,Says Mark Udall decided Obamacare. ... He passed Obamacare with his vote.,fake,1
+412,random_split_sample,mixed,"It doesn't make sense ""historically"" to drop out because the 1968 race was still competitive when ""Bobby Kennedy was assassinated in June in California.""",fake,1
+2291,random_split_sample,mixed,Says North Carolina Republican Senate candidate Thom Tillis supports a plan that would end Medicare as we know it.,fake,1
+3302,random_split_sample,mixed,Says Julie Parrish voted to divert $160 million from public schools to private for-profit schools.,fake,1
+1610,random_split_sample,mixed,Gov. Bill Haslam is making our Economic Development department Sharia compliant by hiring a woman who specializes in Sharia compliance. Thats what her job is.,fake,1
+3108,random_split_sample,mixed,94 percent of those that are employed by the Department of Education at the federal level were deemed by the department as nonessential employees.,fake,1
+1303,random_split_sample,mixed,We have more hospitals that are childrens hospitals than any other state in the union. ,fake,1
+2130,random_split_sample,mixed,Says Russian President Vladimir Putin calls me brilliant.,fake,1
+4380,random_split_sample,mixed,"Under Rosemary Lehmberg, the Travis County D.A.s office convened the grand jury that indicted Rick Perry.",fake,1
+4180,random_split_sample,mixed,83% of doctors have considered leaving the profession because of #Obamacare.,fake,1
+2219,random_split_sample,mixed,"Says Barack Obama is a hypocrite for criticizing President George W. Bushs drone attack program, then using it aggressively as president.",fake,1
+902,random_split_sample,mixed,U.S. Sen. Lindsey Graham says South Carolina has a labor shortage and wants more immigration.,fake,1
+2546,random_split_sample,mixed,"New Jersey alone, my home state, is facing a ten-and-a-half billion dollar shortfall in its 2012 fiscal budget. This means more cuts in state and local spending for education, which means our kids are hurt.",fake,1
+3533,random_split_sample,mixed,"Under the Romney/Ryan budget, interest rates on federal student loans would be allowed to double.",fake,1
+2284,random_split_sample,mixed,Nearly half of all persons under 30 did not go to work today.,fake,1
+3488,random_split_sample,mixed,"Although Democrats represent only 10 of Florida's 25 districts, their districts received 60 percent of the stimulus funds.",fake,1
+2128,random_split_sample,mixed,"When (Barack Obama) took office, 2.3 million people were out of work. Five-plus years later, we have 5 million-plus out of work.",fake,1
+4645,random_split_sample,mixed,Already in Wisconsin we have seen fewer people pursuing education as a career due to the Act 10 collective bargaining law.,fake,1
+181,random_split_sample,mixed,"Under the Hate Crimes bill, ""any pastor, preacher, priest, rabbi or imam who gives a sermon out of their moral traditions about sexual practices could be found guilty of a federal crime.""",fake,1
+679,held_out_topic_sample,economy,Nearly 6 out of 10 believe that money and wealth should be more evenly distributed among a larger percentage of the people in the U.S.,real,0
+3569,held_out_topic_sample,economy,We have not had unemployment this high for this long since the Great Depression.,real,0
+3200,held_out_topic_sample,economy,Of minimum wage workers in Rhode Island only 14 percent serve as sole income earner for their family.,real,0
+1436,held_out_topic_sample,economy,Savannah is home to the fastest-growing port in the nation.,real,0
+2217,held_out_topic_sample,economy,There are actually half a million fewer government employees now than there were when (President Barack) Obama took office.,real,0
+1473,held_out_topic_sample,economy,A 50-50 public-private split for paying for a new Milwaukee Bucks arena would be much better -- in terms of the portion of the public financing -- than most of the other arena projects done around the country.,real,0
+1170,held_out_topic_sample,economy,We have created more jobs in this last year than the Bush administration (did) in eight years.,real,0
+4659,held_out_topic_sample,economy,"The United States of America, right now, has the strongest, most durable economy in the world.",real,0
+2211,held_out_topic_sample,economy,Most private sector jobs in the history of Buffalo exist in Buffalo today,real,0
+1289,held_out_topic_sample,economy,"Some Republicans who voted against the stimulus ""have been all too happy to claim credit for Recovery Act projects and the jobs those projects have produced. They come to the ribbon cuttings.""",real,0
+1383,held_out_topic_sample,economy,We know that every 85 visitors create one Florida job.,real,0
+4445,held_out_topic_sample,economy,The collective net worth of Americans has taken a $5.5 trillion hit ... mainly due to plummeting home values.,real,0
+4631,held_out_topic_sample,economy,We have the most productive workers in the world.,real,0
+597,held_out_topic_sample,economy,Says the Panhandle has had its highest-ever bed tax collections in 2011.,real,0
+1924,held_out_topic_sample,economy,Congressional Budget Office says 8 (percent) unemployment till 2014!,real,0
+858,held_out_topic_sample,economy,"In Wisconsin, a woman only earns 80 cents for every $1 a man earns.",real,0
+67,held_out_topic_sample,economy,Small businesses create 70 percent of the jobs in America.,real,0
+81,held_out_topic_sample,economy,"At the beginning of the last decade ... America had a budget surplus of over $200 billion. By the time I took office, we had a one-year deficit of over $1 trillion and projected deficits of $8 trillion over the next decade.",real,0
+735,held_out_topic_sample,economy,"In 2011, NJ economy ranked 47th--at the bottom with Alabama, Mississippi Wyoming. Under Christie, NJ is falling behind.",real,0
+4536,held_out_topic_sample,economy,Obama-Nelson economic record: Job creation ... at slowest post-recession rate since Great Depression.,real,0
+112,held_out_topic_sample,economy,The (health reform) legislation which Washington passed last year has made it more difficult to hire because its increased costs for employers.,fake,1
+2374,held_out_topic_sample,economy,GDP was zero essentially for the last two quarters.,fake,1
+4428,held_out_topic_sample,economy,Says Denmarks suicide rate has been about twice as high as the United States over the past five decades.,fake,1
+3153,held_out_topic_sample,economy,"Since Mr. Fosters been mayor, we have less small businesses in the city of St. Petersburg.",fake,1
+2779,held_out_topic_sample,economy,"AIG executives ... (took) a junket for over $400,000. Twice.",fake,1
+1492,held_out_topic_sample,economy,Says a new national poll shows the majority of the American people believe we should have a gold standard for U.S. currency.,fake,1
+1545,held_out_topic_sample,economy,"In the 80s, Democrats promised spending cuts, but delivered only tax hikes.",fake,1
+2468,held_out_topic_sample,economy,The only time government employment has gone down during a recession has been under me.,fake,1
+4643,held_out_topic_sample,economy,"Chile ranks third internationally in economic freedom, while the U.S. ranks 17th.",fake,1
+4495,held_out_topic_sample,economy,Wind power is the most undependable form of renewable energy.,fake,1
+2996,held_out_topic_sample,economy,"Under Scott Walker, the Wisconsin middle class is shrinking at a faster rate than any other state in the country.",fake,1
+4318,held_out_topic_sample,economy,The Fed created $15 trillion in the bailout process and $5 trillion went overseas.,fake,1
+4209,held_out_topic_sample,economy,"Under Gov. Scott Walker, employer confidence now stands at 95 percent, compared to only 10 percent at the end of the Gov. Jim Doyle-Mary Burke administration.",fake,1
+623,held_out_topic_sample,economy,"Woonsocket needs a garbage-burning power plant because residents are paying through the nose for electricity thats fueled by foreign oil, at prices that are skyrocketing.",fake,1
+2582,held_out_topic_sample,economy,We cut property taxes by one-third.,fake,1
+1915,held_out_topic_sample,economy,"In June, jobless ranks were higher in nearly 90 percent of U.S. cities.",fake,1
+768,held_out_topic_sample,economy,"Since President Obama took full control of Washington every single day, more than 1,500 of our jobs have been lost.",fake,1
+411,held_out_topic_sample,economy,"During the lead-up to the American Revolutionary War, some guy in Boston got his head blown off because he tried to secretly raise the tax on tea.",fake,1
+4712,held_out_topic_sample,economy,Congressman Kasich wants to use our tax dollars to give secret bonuses to his corporate friends.,fake,1
+1463,held_out_topic_sample,economy,Nonpartisan government analysts say Obamacare will cost our economy up to 2.5 million jobs.,fake,1
+3738,held_out_topic_sample,health-care,One of three patients hospitalized (is) harmed by the care they receive.,real,0
+1140,held_out_topic_sample,health-care,Every new Republican member of the U.S. Senate said they will vote to repeal and replace Obamacare.,real,0
+2795,held_out_topic_sample,health-care,"Under Obamacare, premiums have doubled and tripled in Wisconsin.",real,0
+1583,held_out_topic_sample,health-care,Says six of the states 58 family planning centers had to close because of Gov. Chris Christies budget cuts.,real,0
+3498,held_out_topic_sample,health-care,"Every family health insurance policy has ""a $900 hidden tax"" to subsidize health care costs of the uninsured.",real,0
+4463,held_out_topic_sample,health-care,"About 106,000 soldiers had a prescription of three weeks or more for pain, depression or anxiety medication.",real,0
+4203,held_out_topic_sample,health-care,"The Senate-passed health care bill ""is identical to the Massachusetts health care plan -- the same thing.""",real,0
+2144,held_out_topic_sample,health-care,Half of all adults have a pre-existing condition that could affecttheir health care coverage.,real,0
+2027,held_out_topic_sample,health-care,"When Social Security started, age expectancy for the average man was 58. It was 62 -- 62 for women.",real,0
+4609,held_out_topic_sample,health-care,"One in every five families in the state of New Jersey has a loved one with a mental illness, a serious mental illness, and today, we dont care.",real,0
+1371,held_out_topic_sample,health-care,"Half of all personal bankruptcies in America ""are caused by medical bills.""",real,0
+615,held_out_topic_sample,health-care,"Unlike marijuana, medical cannabis oil cannot get you high.",real,0
+2443,held_out_topic_sample,health-care,Twenty-four percent of doctors in Virginia currently dont accept new Medicaid patients because the reimbursement rates are so low.,real,0
+2755,held_out_topic_sample,health-care,"Polls show Americans are overwhelmingly opposed to Obamacare, especially the individual mandate.",real,0
+1094,held_out_topic_sample,health-care,She stood by ground zero workers who sacrificed their health after so many sacrificed their lives and kept standing till this administration took action.,real,0
+192,held_out_topic_sample,health-care,Texas leads the nation in the percentage of residents without health insurance.,real,0
+1416,held_out_topic_sample,health-care,The 2006 Massachusetts health care law has added (only) about 1 percent to our state budget.,real,0
+4783,held_out_topic_sample,health-care,Says the director of an anti-abortion group receiving a Texas grant to provide womens health services believes HIV can be spread through the sewer system.,real,0
+3582,held_out_topic_sample,health-care,Less than four cents of every health care dollar is spent on prevention and public health.,real,0
+2878,held_out_topic_sample,health-care,"Ninety-five percent of Oregonians now have health insurance coverage, tens of thousands for the very first time.",real,0
+650,held_out_topic_sample,health-care,"Every year in the United States between 3,000 and 4,500 severe vaccine reactions are reported to the Centers for Disease Control. Not mild reactions. Severe reactions that land somebody in the hospital, the intensive care unit or cause a permanent disability or death.",fake,1
+4353,held_out_topic_sample,health-care,"In the health care bill, were now offering insurance for dogs.",fake,1
+4340,held_out_topic_sample,health-care,"I was the first presidential candidate to lay out a specific, truly universal health care plan.",fake,1
+4103,held_out_topic_sample,health-care,A hidden provision in Obamacare taxes sporting goods as medical devices.,fake,1
+1658,held_out_topic_sample,health-care,Weve got close to 7 million Americans who have access to health care for the first time because of Medicaid expansion.,fake,1
+823,held_out_topic_sample,health-care,The new health care law crushes small businesses with billions in penalties.,fake,1
+1332,held_out_topic_sample,health-care,"Obama ""only wants your children to have health insurance.""",fake,1
+2783,held_out_topic_sample,health-care,"Jeff Merkley was the deciding vote on Obamacare, which in Oregon has been an unmitigated disaster.",fake,1
+4814,held_out_topic_sample,health-care,Sen. Bob Menendez voted to enact a new tax on the sale of homes of 3.8%.,fake,1
+4334,held_out_topic_sample,health-care,"Another one he should veto is the SCHIP program, which he should say 'Take the C out of, because now it's for everybody, like every other entitlement program.'",fake,1
+755,held_out_topic_sample,health-care,Says Hillary Clinton is proposing destroying Medicare for seniors.,fake,1
+647,held_out_topic_sample,health-care,"Romneycare has killed 18,000 Massachusetts jobs.",fake,1
+693,held_out_topic_sample,health-care,The folks in Washington are already forcing you to buy government health care.,fake,1
+2911,held_out_topic_sample,health-care,"Insurers delayed an Illinois man's treatment, and he died because of it.",fake,1
+1446,held_out_topic_sample,health-care,"Says the health care law rations care, like systems in Canada and Great Britain.",fake,1
+451,held_out_topic_sample,health-care,"Says any attempt to try to compare the Massachusetts health care law with the federal health care law is completely, intellectually dishonest. Governor Romney did not raise one tax in doing what he did.",fake,1
+1499,held_out_topic_sample,health-care,A hidden provision in the health care law taxes sporting goods as medical devices.,fake,1
+272,held_out_topic_sample,health-care,The IRS will have the ability potentially to deny or delay health care.,fake,1
+3952,held_out_topic_sample,health-care,"Romney left Massachusetts ""with a $245-million debt because of the big government-mandated health care system.""",fake,1
+2146,held_out_topic_sample,health-care,"Says the goal of the Affordable Care Act was to get 30 million people insured, but it only got 7 million.",fake,1
+989,held_out_topic_sample,candidates-biography,"The IRS filed an $11,000 lien against (Allen) West for back taxes. Three liens were placed on his home for unpaid bills, and a judge ordered West to pay over $5,000 for past due credit card bills.",real,0
+2255,held_out_topic_sample,candidates-biography,"Says Trump ties are made in China, not Colorado. Trump suits in Mexico, not Michigan. Trump furniture in Turkey, not Ohio. Trump picture frames in India, not Wisconsin.",real,0
+3006,held_out_topic_sample,candidates-biography,The only time over the last 25 years when the states unemployment rate exceeded the U.S. average was when (Mary) Burke was commerce secretary.,real,0
+3722,held_out_topic_sample,candidates-biography,I have 35 years' experience making change.,real,0
+762,held_out_topic_sample,candidates-biography,"Says that, as a Supreme Court justice, Greg Abbott found that a company whose vacuum cleaners were sold door to door had no responsibility in the hiring of a salesman who raped a customer.",real,0
+1258,held_out_topic_sample,candidates-biography,I have a very conservative voting record.,real,0
+971,held_out_topic_sample,candidates-biography,"Susie Lee and her husband own 17 homes across the country and use their private jet to take vacations, and invest in companies like Walmart, Halliburton and GEO Group.",real,0
+3684,held_out_topic_sample,candidates-biography,"I went to the Olympics that was out of balance, and we got it on balance.",real,0
+1825,held_out_topic_sample,candidates-biography,"The Associated Press called Charlie Crist's attacks ""over the top,"" ""out of context,"" and ""not true.""",real,0
+3315,held_out_topic_sample,candidates-biography,"Gov. Lawton Chiles said ""if I were to become ... become speaker of the House it would be (his) worst nightmare.""",real,0
+188,held_out_topic_sample,candidates-biography,Says state Supreme Court candidate Joe Donald twice supported incumbent Justice Rebecca Bradley.,real,0
+1058,held_out_topic_sample,candidates-biography,Ill be running against a career politician.,real,0
+3956,held_out_topic_sample,candidates-biography,"What difference, at this point, does it make? I am the guy that got under her skin and provoked that infamous response from Hillary Clinton by asking a pretty simple question, Why didnt you just pick up the phone and call the survivors (of the Benghazi attack)?",real,0
+2438,held_out_topic_sample,candidates-biography,"Scott Maddox is a ""lobbyist.""",real,0
+2116,held_out_topic_sample,candidates-biography,Kendrick Meek claims hes the only candidate who saidSonia Sotomayor will make an excellent Supreme Court justice.,real,0
+2812,held_out_topic_sample,candidates-biography,"Thanks to you, in under one week we have the largest GOP (Facebook) page in the Governor's race!",real,0
+2121,held_out_topic_sample,candidates-biography,"On the day that (the Republican) state leader resigned in disgrace, a Shred-It' truck rolled up to Republican headquarters.",real,0
+4526,held_out_topic_sample,candidates-biography,"Says in 2002, he won more Hispanic votes than Anglo votes, 60 percent in the state.",real,0
+168,held_out_topic_sample,candidates-biography,Trump proposed enacting the largest tax increase in American history.,real,0
+4363,held_out_topic_sample,candidates-biography,"Says Donald Trump has bankrupted his companies not once, not twice but four times.",real,0
+2641,held_out_topic_sample,candidates-biography,I started the whole year as a senior on the University of Illinois football team and led the team in interceptions and tackles from defensive back.,fake,1
+2466,held_out_topic_sample,candidates-biography,"Says, regarding the presence of classified information in her email, FBI Director James Comey said my answers were truthful, and what Ive said is consistent with what I have told the American people.",fake,1
+3570,held_out_topic_sample,candidates-biography,Says Gov. Rick Perry is spending Texans hard-earned money to live like Louie XIV.,fake,1
+3814,held_out_topic_sample,candidates-biography,FBI confirms evidence of huge underground Clinton sex network.,fake,1
+3732,held_out_topic_sample,candidates-biography,"When you look at the nearly 150 men and women who have served us on the Texas Supreme Court, more than half of them had zero prior judicial experience.",fake,1
+2965,held_out_topic_sample,candidates-biography,"In 1992, Barack Obama directed ""Project Vote - an arm of ACORN that also encouraged voter registration.""",fake,1
+3762,held_out_topic_sample,candidates-biography,"Obama is the Senate's ""most liberal.""",fake,1
+600,held_out_topic_sample,candidates-biography,Mark Kirk: Lied about going to war. Opposed middle class tax cuts. And said unemployments not that big an issue.,fake,1
+4037,held_out_topic_sample,candidates-biography,"Says Barack Obama endorsed a total ban on the manufacture, sale and possession of all handguns.",fake,1
+4720,held_out_topic_sample,candidates-biography,Says opponent David Dewhurst is a career politician.,fake,1
+2235,held_out_topic_sample,candidates-biography,"Says Hillary Clinton has been a champion of globalist trade agreements. ... Worst of all, they are now pushing the disastrous 5,000-page Obamatrade the Trans-Pacific Partnership agreement.",fake,1
+2539,held_out_topic_sample,candidates-biography,Says Ted Cruzs father was with Lee Harvey Oswald before the assassination of President John F. Kennedy.,fake,1
+2863,held_out_topic_sample,candidates-biography,I fought 38 Studios from the beginning.,fake,1
+1511,held_out_topic_sample,candidates-biography,"U.S. Reps. Hank Johnson, John Lewis and other members of the Congressional Progressive Caucus are socialists who are openly serving in the U.S. Congress.",fake,1
+4551,held_out_topic_sample,candidates-biography,"In one year, (President Obama) provided $90 billion in breaks to the green energy world into solar and wind, to Solyndra and Fisker and Tesla and Ener1.",fake,1
+4109,held_out_topic_sample,candidates-biography,Says she is a registered nurse.,fake,1
+3661,held_out_topic_sample,candidates-biography,Says David Rivera allowed House Republican leaders to strip key provisions from the STOCK Act that would crack down on insider trading by members of Congress.,fake,1
+3951,held_out_topic_sample,candidates-biography,I kicked crooked cops and government officials off the public pension rolls.,fake,1
+1552,held_out_topic_sample,candidates-biography,Accuses Ed FitzGerald of pay-to-play and corruption politics.,fake,1
+2854,held_out_topic_sample,candidates-biography,Says the majority of candidates in Texas 25th Congressional District live outside the district.,fake,1
+1958,held_out_topic_sample,education,Says a change in law he carried stopped a $100 million tax increase in the Dallas school district.,real,0
+3840,held_out_topic_sample,education,The top25 hedge fund managers (are) making more than all of Americas kindergarten teachers combined.,real,0
+1936,held_out_topic_sample,education,Says a portfolio managed by the Texas General Land Office earned 22 percent last year while the states emergency reserve account experienced a 1 percent gain.,real,0
+1191,held_out_topic_sample,education,"Says he ""fought against $3 billion in cuts to public education since 2003.""",real,0
+3528,held_out_topic_sample,education,"Says in his years as a Texas legislator, we passed three pay increases for teachers and provided them with health insurance.",real,0
+2085,held_out_topic_sample,education,Texas children may have a teacher who never spent one minute practicing teaching.,real,0
+4305,held_out_topic_sample,education,"In Austin, Ive got half-a-dozen or more schools on a list to be closed one of which I presented a federal blue-ribbon award to for excellence. And several hundred school personnel on the list for possible terminations.",real,0
+2977,held_out_topic_sample,education,Says more than eight countries lead the United States in the percentage of college graduates.,real,0
+1320,held_out_topic_sample,education,"Making public colleges and universities tuition-free, that exists in countries all over the world, used to exist in the United States.",real,0
+1641,held_out_topic_sample,education,Says Obama doubled funding for the Pell Grant.,real,0
+2954,held_out_topic_sample,education,Jason Carter backed three of Nathan Deals budgets but accuses the governor of underfunding education.,real,0
+645,held_out_topic_sample,education,There are 49 different federal job training programs that report to eight agencies.,real,0
+2959,held_out_topic_sample,education,(The Opportunity Scholarship Act) would be funded directly from public school budgets. So it would absolutely take money out of the public school system to transfer to private and religious schools.,real,0
+1457,held_out_topic_sample,education,"In 2011, our state-run lottery funded New Jersey classrooms by over $930 million.",real,0
+4498,held_out_topic_sample,education,"Tommy Thompson created the first school choice program in the nation, giving thousands of Milwaukee students the choice of where they go to school no matter where they live or how much money their parents make.",real,0
+3527,held_out_topic_sample,education,"The HOPE scholarship has helped turn our University System into one of the best in the Southeast, with two institutions ranked in the top 20 of public universities in the country.",real,0
+3930,held_out_topic_sample,education,"We have a system now where in 40 states, the highest-paid public employee is the state universitys head football or basketball coach.",real,0
+4152,held_out_topic_sample,education,We spend more per student than almost any other major country in the world.,real,0
+2222,held_out_topic_sample,education,House Bill 2301 never had a public hearing,real,0
+977,held_out_topic_sample,education,"Just in the past 10 years, college tuition has increased 28 percent.",real,0
+4041,held_out_topic_sample,education,State Rep. Elena Parent supported Governor Nathan Deals plan to slash the HOPE scholarship.,fake,1
+4813,held_out_topic_sample,education,I think its seven or eight of the California system of universities dont even teach an American history course. Its not even available to be taught.,fake,1
+2584,held_out_topic_sample,education,"Some of the colleges, including AM, have already guaranteed that they will not increase their tuition.",fake,1
+556,held_out_topic_sample,education,"Says nobody in higher education believes Gov. Rick Perrys proposal to serve up $10,000 college degrees is possible.",fake,1
+3672,held_out_topic_sample,education,Common Core means there are over 300 data elements the government is going to be collecting about your children and about you.,fake,1
+3108,held_out_topic_sample,education,94 percent of those that are employed by the Department of Education at the federal level were deemed by the department as nonessential employees.,fake,1
+4586,held_out_topic_sample,education,On Common Core.,fake,1
+942,held_out_topic_sample,education,"The form students fill out to get college financial aid is ""longer than the form to get U.S. citizenship.""",fake,1
+4578,held_out_topic_sample,education,Californias Prop 55 prevents $4 billion in new cuts to our schools.,fake,1
+471,held_out_topic_sample,education,"Over half of the young people in medical, dental and law schools are women.",fake,1
+2929,held_out_topic_sample,education,"Says that over the past 20 years, Texas public school spending rose 142 percent and per-pupil spending more than tripled when adjusted for inflation.",fake,1
+4784,held_out_topic_sample,education,Democrats are cutting our school funding. Four times in the last 10 years before we came into office.,fake,1
+3088,held_out_topic_sample,education,Says Texas schools have had massive increases in class sizes with Rick Perry as governor.,fake,1
+4394,held_out_topic_sample,education,Rebuilding three high schools will benefit 40 percent of Portland Public School students.,fake,1
+803,held_out_topic_sample,education,Portland Community College serves more students than all of the states universities combined.,fake,1
+3600,held_out_topic_sample,education,"Three years after getting the $100 million (from Mark Zuckerberg), less than two-thirds of students in Cory Bookers Newark graduate.",fake,1
+3144,held_out_topic_sample,education,On Common Core.,fake,1
+3989,held_out_topic_sample,education,Republicans have already cut our neighborhood public schools three budgets in a row.,fake,1
+2275,held_out_topic_sample,education,"In the history department at the University of Texas, out of 50 registered voters, only one is a Republican.",fake,1
+2083,held_out_topic_sample,education,Says the president of the University of Texas has raised four-year student graduation rates to 75 percent.,fake,1
+4798,held_out_topic_sample,elections,"For the first time in over 40 years, Republicansdont hold a single statewide office in Virginia.",real,0
+341,held_out_topic_sample,elections,I earned more votes in the state of Wisconsin than Donald Trump did in New York.,real,0
+2650,held_out_topic_sample,elections,Youre more likely to get struck by lightning in Texas thanfind in-person voter fraud.,real,0
+3078,held_out_topic_sample,elections,"House Speaker Dean Cannon says that freshmen lawmakers account for one-third of the 120-member House, and that two-thirds of the chamber have two years or less experience.",real,0
+300,held_out_topic_sample,elections,The last time Republican U.S. Senate candidates beat more than two (incumbents) was 1980.,real,0
+3906,held_out_topic_sample,elections,Says a Republican hasnt won [an election] for a presidency in New Jersey since 1988.,real,0
+1967,held_out_topic_sample,elections,Says theres no language in the U.S. Constitution that prevents someone from running for Congress simultaneously in multiple states.,real,0
+3429,held_out_topic_sample,elections,"Says if elected, he would be the first Mayor who lives east of 82nd.",real,0
+1994,held_out_topic_sample,elections,Did you know Wisconsins AFSCME union has lost 50%+ of its members since no longer requiring membership?,real,0
+4415,held_out_topic_sample,elections,Texas is the state that has now gone the longest without electing a Democrat statewide.,real,0
+2541,held_out_topic_sample,elections,"Legally, it doesnt make any difference which state district you live in when running for Congress.",real,0
+697,held_out_topic_sample,elections,Twenty-six men named William have been elected to statewide office and only seven women have had the honor.,real,0
+4102,held_out_topic_sample,elections,"At this point in 2012, Rick Perry was ahead at 29.9 percent, and we had seven more leads before it finally settled on Mitt Romney.",real,0
+3020,held_out_topic_sample,elections,To vote in Mexico every eligible Mexican citizen has to have a tamper-proof photo-ID card with a thumbprint and an embossed hologram.,real,0
+415,held_out_topic_sample,elections,Only 20 percent of Americans admit to being Republicans anymore.,real,0
+3219,held_out_topic_sample,elections,Its the first time in the nation this many members have been drawn (by a Legislature) into the same districts where it wasnt a court order.,real,0
+342,held_out_topic_sample,elections,Says she condemned violence at a campaign stop in Arizona in March.,real,0
+3242,held_out_topic_sample,elections,Says Donald Trump has supported a Canadian-style universal health care system.,real,0
+1930,held_out_topic_sample,elections,"Says Hillary Clintons rejection of efforts to make it easier to vote and harder to cheat not only defies logic, but the will of the majority of Americans.",real,0
+3590,held_out_topic_sample,elections,BP is setting up claims offices throughout the state.,real,0
+598,held_out_topic_sample,elections,On whether he wants to be vice president.,fake,1
+1566,held_out_topic_sample,elections,Californias proposed tobacco tax diverts 82 percent of the new taxes to line the pockets of wealthy special interests like insurance companies who dont have to help even one more patient.,fake,1
+750,held_out_topic_sample,elections,Early voting remains at 96 hours.,fake,1
+4263,held_out_topic_sample,elections,An analysis showed that Bernie Sanders would have won the Democratic nomination if it were not for the Super Delegates.,fake,1
+4584,held_out_topic_sample,elections,Republicans offered Wisconsin bar patrons free shots (of alcohol) to sign recall petitions against Democrats.,fake,1
+2053,held_out_topic_sample,elections,I didn't campaign on a public option.,fake,1
+3695,held_out_topic_sample,elections,"Voter identification laws make it complicated and expensive to get an ID, essentially instituting a modern-day poll tax.",fake,1
+4474,held_out_topic_sample,elections,Victory! Republicans by 2 to 1 vote to endorse Mark Neumann on first ballot at GOP convention.,fake,1
+780,held_out_topic_sample,elections,"In the New York 9th District, there is a large number of people who went to the polls tonight who didnt support the president to begin with and dont support Democrats -- and its nothing more than that.",fake,1
+1608,held_out_topic_sample,elections,Says in 2012 Obama won in every state that did not require a photo ID and lost in every state that did require a photo ID in order to vote.,fake,1
+778,held_out_topic_sample,elections,An aide acted on his own and was not representing the Thompson campaign when he sent an email criticizing the sexual orientation of U.S. Senate candidate Tammy Baldwin.,fake,1
+4292,held_out_topic_sample,elections,"Kay Bailey Hutchison was elected state treasurer, succeeding Ann Richards. Democrats then abolished the position ... Hutchison later became a U.S. senator.",fake,1
+2604,held_out_topic_sample,elections,"Human error, such as skipping a community in the Wisconsin Supreme Court race, is common in (the vote-tabulation) process.",fake,1
+4488,held_out_topic_sample,elections,"In 2011, Alabama and Massachusetts passed legislation allowing non-citizens who are legal residents to vote in state and local elections.",fake,1
+2344,held_out_topic_sample,elections,"The polling shows over and over again that, unlike Donald Trump, that with me as the nominee, we beat Hillary Clinton.",fake,1
+952,held_out_topic_sample,elections,"Under Floridas voting law, a requirement to turn in voter registrations within 48 hours makes it impossible to meet the deadline if youre working right to the end of the week.",fake,1
+790,held_out_topic_sample,elections,"Governor Christie also remains the only Governor since World War II, among both Democrats and Republicans, who failed to have his party win control of at least one legislative body over the course of his term.",fake,1
+2943,held_out_topic_sample,elections,"Iowa, for good reason, for constitutional reasons, for reasons related to the Lord, should be the first caucus and primary.",fake,1
+2642,held_out_topic_sample,elections,The Democratic Party is getting smaller and smaller and smaller.,fake,1
+3449,held_out_topic_sample,elections,On choosing a Texas House speaker,fake,1
+2401,held_out_topic_sample,federal-budget,"By the end of his first term, President Obama will have added as much debt as all the prior 43 presidents combined.",real,0
+84,held_out_topic_sample,federal-budget,The Paul Ryan budget proposal would privatize Medicare.,real,0
+3950,held_out_topic_sample,federal-budget,The National Technical Information Service spends millions of taxpayer dollars to print and sell government documents that are available free in online searches.,real,0
+563,held_out_topic_sample,federal-budget,I did not support the sequester.,real,0
+2316,held_out_topic_sample,federal-budget,The interest on the debt now is going to approach in the next couple of years ... what we spend in the national defense budget.,real,0
+653,held_out_topic_sample,federal-budget,Surveys show that many of our citizens think we devote a full quarter or even a third of our federal budget to foreign aid.,real,0
+3794,held_out_topic_sample,federal-budget,"The so-called doc fix in the fiscal cliff deal will cut payments for treating illnesses disproportionately impacting minorities, including end stage renal disease and diabetes.",real,0
+2342,held_out_topic_sample,federal-budget,Washington cannot hide from the fact that Congress hiked the national debt ceiling to $14.3 trillion. They cannot hide from the fact . . . that the budget that theyre going forward with has more than a $5 trillion in debt in it over the next five years.,real,0
+4512,held_out_topic_sample,federal-budget,"Medicare costs have slowed down dramatically. In fact, the first two months of this fiscal year, Medicare costs were down even in nominal terms relative to the previous year.",real,0
+2302,held_out_topic_sample,federal-budget,"Says Tommy Thompsons tax plan amounts to an average tax cut of almost $87,000 for the top 1 percent.",real,0
+32,held_out_topic_sample,federal-budget,Says U.S. Rep. Steve Southerland voted to keep the shutdown going.,real,0
+4017,held_out_topic_sample,federal-budget,CBO reports that delaying the Obamacare individual mandate will reduce the deficit by $35 billion over ten years.,real,0
+1594,held_out_topic_sample,federal-budget,House Appropriations Chair David Obey's partial earmark ban wouldn't apply to 90% of earmarks.,real,0
+4497,held_out_topic_sample,federal-budget,The House has never failed to pass a budget in the modern era.,real,0
+3381,held_out_topic_sample,federal-budget,"In just a few decades, Social Security, Medicare and Medicaid, other mandatory spending programs, and paying interest due on the debt will eclipse our entire budget.",real,0
+1664,held_out_topic_sample,federal-budget,"Re: (Marco) Rubios support of earmark ban: In 2002 alone, he requested 37 earmarks worth $43 million.",real,0
+2649,held_out_topic_sample,federal-budget,I stopped requesting earmarks in 2008.,real,0
+2548,held_out_topic_sample,federal-budget,Says Republicans have declared that theyre going to convert the Medicare program into a voucher program.,real,0
+2807,held_out_topic_sample,federal-budget,"President Obama budget request for veterans ismore than double the amount in constant dollars appropriated in 1980, when the veterans population was larger by a third.",real,0
+1540,held_out_topic_sample,federal-budget,"Eliminating earmarks ""would make barely a drop in the bucket with regard to the national debt, the deficit.""",real,0
+1254,held_out_topic_sample,federal-budget,Its coming. Nobody can stop this train.,fake,1
+984,held_out_topic_sample,federal-budget,On supporting the budget proposed by Rep. Paul Ryan,fake,1
+117,held_out_topic_sample,federal-budget,We spend less on defense today as % of GDP than at any time since Pearl Harbor.,fake,1
+4793,held_out_topic_sample,federal-budget,"Like me, Scott Walker opposed the 1998 transportation bill and the $9 billion of wasteful spending.",fake,1
+3789,held_out_topic_sample,federal-budget,U.S. Reps. John Barrow and Sanford Bishop and their fellow Democrats went on a spending spree and now their credit card is maxed out.,fake,1
+2291,held_out_topic_sample,federal-budget,Says North Carolina Republican Senate candidate Thom Tillis supports a plan that would end Medicare as we know it.,fake,1
+3907,held_out_topic_sample,federal-budget,Says Mary Landrieu voted to fund benefits for illegal immigrants ahead of veterans.,fake,1
+3705,held_out_topic_sample,federal-budget,"Says U.S. Rep. Steve Daines, R-Mont., opposes a vote on his own legislation that he proposed just a few months ago.",fake,1
+825,held_out_topic_sample,federal-budget,South Korea doesnt pay the United States for U.S. troops that protect their country.,fake,1
+3919,held_out_topic_sample,federal-budget,Medicare insurance premiums will be rising to $120.20 per month in 2013 and $247.00 per month in 2014.,fake,1
+167,held_out_topic_sample,federal-budget,The omnibus bill has only $3.8 billion in earmarks.,fake,1
+87,held_out_topic_sample,federal-budget,Says cuts to Medicare affect people who have already paid in. We paid for it.,fake,1
+1654,held_out_topic_sample,federal-budget,"In 2001, former Federal Reserve chairman Alan Greenspan ""justified increasing spending and cutting taxes, saying that we didn't really need to pay down the debt.""",fake,1
+1284,held_out_topic_sample,federal-budget,"Barack Obama, right now, No. 1, over seven years has dramatically degraded our military.",fake,1
+3298,held_out_topic_sample,federal-budget,The size of our federal government has more than doubled since the year 2000.,fake,1
+4261,held_out_topic_sample,federal-budget,Scott Walker supported the same transportation bill hes attacking me for. He said at the time it would save the taxpayers money.,fake,1
+196,held_out_topic_sample,federal-budget,Says Paul Ryans budget plan ends Medicare.,fake,1
+1138,held_out_topic_sample,federal-budget,"President Obama pledged to go through the budget 'line by line,' but on his watch, non-defense spending has spiraled out of control, increasing by 67 percent in the last year alone.",fake,1
+4310,held_out_topic_sample,federal-budget,"A study showed that President Barack Obamas health-care reforms will devastate Wisconsin by pushing people off employer-sponsored insurance, driving up premiums, increasing dependency and making 122,000 people ineligible for Medicaid.",fake,1
+3809,held_out_topic_sample,federal-budget,"Mitt Romney, Rick Perry, and Newt Gingrich all say they would cut foreign aid to Israel and every other country to zero.",fake,1
+3878,held_out_topic_sample,crime,"Worldwide credit card transactions, the credit card fraud rate is 0.04 percent, compared to almost 8 percent, 9 percent, 10 percent of Medicare fraud.",real,0
+3819,held_out_topic_sample,crime,Jasper County in Texas raised property taxes by 7 percent in order to pay for one death penalty case.,real,0
+2132,held_out_topic_sample,crime,Texas has a higher incarceration rate than Russia or Iran.,real,0
+417,held_out_topic_sample,crime,The No. 1 cause of death for African-American males15-34 is murder.,real,0
+2378,held_out_topic_sample,crime,"An organized crime syndicate was extorting money from his (Tom Ganleys) business, threatening his family, but he fought back and won the FBIs highest civilian award",real,0
+2839,held_out_topic_sample,crime,Nearly one in five women in America has been a victim of rape or attempted rape.,real,0
+2314,held_out_topic_sample,crime,African-Americans dont use drugs at a higher level than whites but wind up going to prison six times more.,real,0
+3352,held_out_topic_sample,crime,Says Oregon ranks 30th in the nation with regard to its incarceration rate.,real,0
+620,held_out_topic_sample,crime,Joe Biden wrote the Violence Against Women Act ... the rate of domestic violence went down dramatically.,real,0
+732,held_out_topic_sample,crime,"Here are the stats: Per population, we kill each other with guns at a rate 297x more than Japan, 49x more than France, 33x more than Israel.",real,0
+512,held_out_topic_sample,crime,"According to ATF data, 70 percent of firearms recovered and traced in drug cartel crimes in Mexico originated from the United States.",real,0
+2997,held_out_topic_sample,crime,"One in five women in the military are receiving unwanted sexual contact, as are 3.3 percent of men.",real,0
+2590,held_out_topic_sample,crime,The FBI is involved in an investigation about people in the Rio Grande Valley who are using cocaine to buy votes.,real,0
+543,held_out_topic_sample,crime,"We have at least 200,000 to 300,000 hate crimes in a given year.",real,0
+2563,held_out_topic_sample,crime,Crime in Atlanta is down 18 percent since 2009.,real,0
+3558,held_out_topic_sample,crime,Theres no statistical evidence that a waiting period for handgun purchases reduces violence whatsoever.,real,0
+2252,held_out_topic_sample,crime,"In Wisconsin, deaths from domestic violence are at the highest in 10 years.",real,0
+3530,held_out_topic_sample,crime,"Says since Australia passed tough gun laws, homicides by firearm have declined almost 60 percent.",real,0
+133,held_out_topic_sample,crime,Says Texas has 11 different felonies you can commit with an oyster.,real,0
+3568,held_out_topic_sample,crime,My Treasury team eliminated a 900-case backlog in the Crime Victim Compensation Program.,real,0
+1474,held_out_topic_sample,crime,"Americas gun-related homicide rate would be about the same as Belgiums if you left out California, Illinois, D.C. and New Jersey, places with some of the strictest gun control laws in the U.S.",fake,1
+2771,held_out_topic_sample,crime,The man who killed a motorist who fatally struck a 2-year-old was back on the street because he had received a 13-year sentence for bank robbery but only served two years.,fake,1
+844,held_out_topic_sample,crime,"Dozens of artists, including Justin Timberlake, Jay Z and Rihanna, are canceling Florida shows like Stevie Wonder in protest of stand your ground.",fake,1
+2451,held_out_topic_sample,crime,"We continue to see these isolated incidents of people trying to vote five, six times a day.",fake,1
+2215,held_out_topic_sample,crime,"Says no, youre wrong, responding to the assertion that stop-and-frisk was ruled unconstitutional in New York.",fake,1
+887,held_out_topic_sample,crime,Says the Obama administration plans to reduce the number of beds devoted to holding individuals violating immigration laws and to release hundreds of dangerous criminals into our communities.,fake,1
+3550,held_out_topic_sample,crime,The attorney general requires that rape victims pay for the rape kit.,fake,1
+2750,held_out_topic_sample,crime,25% of human trafficking victims are located in Texas.,fake,1
+1939,held_out_topic_sample,crime,"Across the board, violent crime in jurisdictions that recognize the Right to Carry is lower than in areas that prevent it.",fake,1
+1441,held_out_topic_sample,crime,"Phoenix, Arizona, Im told, is now the No. 2 kidnapping capital in the world, right behind Mexico City.",fake,1
+473,held_out_topic_sample,crime,Says Hillary Clinton wants to have open borders.,fake,1
+2597,held_out_topic_sample,crime,Says he voted for even stronger protections (in the Violence Against Women Act)than Obamas agenda will allow.,fake,1
+1769,held_out_topic_sample,crime,"My ""border security efforts have led to a 60 percent decrease in border crime.""",fake,1
+4050,held_out_topic_sample,crime,"In Chicago, which has the toughest gun laws in the United States, probably you could say by far, they have more gun violence than any other city.",fake,1
+4402,held_out_topic_sample,crime,"When Atlanta Police Chief George Turner was interim head of the department, overall crime fell 14 percent and violent crime dropped 22.7 percent.",fake,1
+2593,held_out_topic_sample,crime,There is a 34 percent increase in violent crime in the state of California. And thats just within the last year.,fake,1
+1807,held_out_topic_sample,crime,Ive shut down pill mills.,fake,1
+3284,held_out_topic_sample,crime,Says crime statistics show blacks kill 81 percent of white homicide victims.,fake,1
+2199,held_out_topic_sample,crime,Barack Obama has consistently voted against tougher penalties for criminals.,fake,1
+834,held_out_topic_sample,crime,"When I was growing up as a kid in the city of Milwaukee, if we averaged 4 homicides a year in the entire city that was a record number.",fake,1
+1460,held_out_topic_sample,foreign-policy,"Says that in 2008, President Barack Obama said normalization with Cuba would first require liberation of all political prisoners and some basic steps toward freedom, including freedom of the press, political parties, labor unions.",real,0
+2356,held_out_topic_sample,foreign-policy,Says Donald Trump said the U.S. should encourage Japan to get nuclear weapons.,real,0
+4302,held_out_topic_sample,foreign-policy,"Says Apple CEO Steve Jobs told President Obama that the company moved factories to China because it needed 30,000 engineers.",real,0
+293,held_out_topic_sample,foreign-policy,"In exchange for five minutes with Bill Clinton, the government of Qatar was going to give $1 million to the Clinton Foundation.",real,0
+2445,held_out_topic_sample,foreign-policy,"Irans regime is responsible for more than 1,000 American casualties during the Iraq war and has plotted a terrorist attack here in our nations capital.",real,0
+3017,held_out_topic_sample,foreign-policy,"Sen. Obama has declared, and repeatedly reaffirmed his intention to meet the president of Iran without any preconditions.",real,0
+3238,held_out_topic_sample,foreign-policy,Says Fox News gave Republicansenators twice the air time as Democrats during a hearing about theIslamic State.,real,0
+4665,held_out_topic_sample,foreign-policy,Nine million people have lower-cost HIV/AIDS medicine because of the work of the Clinton Foundation and my husband.,real,0
+4260,held_out_topic_sample,foreign-policy,"We admit more than 100,000 lifetime migrants from the Middle East each year.",real,0
+529,held_out_topic_sample,foreign-policy,"John McCain's top foreign policy adviser lobbied for... the Republic of Georgia, and McCain has mirrored the position advocated by the government.",real,0
+1121,held_out_topic_sample,foreign-policy,"Countries bombed: Obama 7, Bush 4",real,0
+2197,held_out_topic_sample,foreign-policy,President Barack Obama had the legal authority to strike Syria without a vote from Congress.,real,0
+676,held_out_topic_sample,foreign-policy,"A lot of what (Cubas) survival depends on is Venezuelan oil money, which is drying up.",real,0
+4224,held_out_topic_sample,foreign-policy,Says John Bolton supported the Iraq War and said last year thatI still think the decision to overthrow Saddam was correct.,real,0
+560,held_out_topic_sample,foreign-policy,"You see a whole bunch of Korean cars here in the United States, and you dont see any American cars in Korea.",real,0
+4514,held_out_topic_sample,foreign-policy,Says Romney called Russia our No. 1 enemy.,real,0
+1248,held_out_topic_sample,foreign-policy,The Nordic countries are some of the few countries that meet development aid goals.,real,0
+3697,held_out_topic_sample,foreign-policy,Refugees are subject to more rigorous screening than the average tourist in the U.S.,real,0
+3076,held_out_topic_sample,foreign-policy,"Says Vladimir Putin once said, The breakup of the Soviet Union was the greatest geopolitical tragedy of the 20th century.",real,0
+4773,held_out_topic_sample,foreign-policy,"In Iraq, violence is down to an all-time low since the start of the war.",real,0
+2664,held_out_topic_sample,foreign-policy,President Barack Obama has weakened the respect for America abroad.,fake,1
+1217,held_out_topic_sample,foreign-policy,"While President Obama says all options are on the table for preventing a nuclear Iran, Hagel says military action is not a viable, feasible, responsible option.",fake,1
+2841,held_out_topic_sample,foreign-policy,I recently had the opportunity to vote to give the president limited authority to begin strikes against terrorists in Iraq and Syria.,fake,1
+4486,held_out_topic_sample,foreign-policy,"Says Joseph Stalin said if you want to bring America down you, have to undermine three things: our spiritual life, our patriotism and our morality.",fake,1
+2921,held_out_topic_sample,foreign-policy,"After the U.S.-led military alliance ejected Saddam Husseins forces from Kuwait in 1991, the Kuwaitis never paid us.",fake,1
+2458,held_out_topic_sample,foreign-policy,"If youre from Syria and youre a Christian, you cannot come into this country as a refugee.",fake,1
+1932,held_out_topic_sample,foreign-policy,Says that President Barack Obama said an attack on Syria was going to be a pinprick.,fake,1
+3523,held_out_topic_sample,foreign-policy,"Barack Obama ""openly supported (opposition leader) Raila Odinga during his visit to Africa in 2006.""",fake,1
+1479,held_out_topic_sample,foreign-policy,"Documents released by Edward Snowden reveal that American, Britishand Israeli intelligence agencies worked together to create the Islamic State.",fake,1
+3009,held_out_topic_sample,foreign-policy,"Obama has been sending taxpayer dollars, at least $350,000 to fund anti-Likud, anti-Netanyahu groups in Israelfor (the) election.",fake,1
+3505,held_out_topic_sample,foreign-policy,Hillary Clinton invented ISIS with her stupid policies. She is responsible for ISIS.,fake,1
+982,held_out_topic_sample,foreign-policy,"Why would our president close the embassy to the Vatican? Hopefully, it is not retribution for Catholic organizations opposing Obamacare.",fake,1
+2846,held_out_topic_sample,foreign-policy,The presidents first major foreign policy speech in Cairo was to apologize for our country.,fake,1
+1619,held_out_topic_sample,foreign-policy,"Obama ""suggested bombing Pakistan.""",fake,1
+2449,held_out_topic_sample,foreign-policy,American troops have never been under the formal control of another nation.,fake,1
+2521,held_out_topic_sample,foreign-policy,Says Barack Obama said that ordinary men and women are too small-minded to govern their own affairs and that individuals should surrender their rights to an all-powerful sovereign.,fake,1
+1742,held_out_topic_sample,foreign-policy,The Iran deal trusts the Iranians to inspect themselves.,fake,1
+2423,held_out_topic_sample,foreign-policy,"As first lady, Clinton would travel to places that were ""too small, too poor or too dangerous"" for the president.",fake,1
+2936,held_out_topic_sample,foreign-policy,Iranian mullahs took American hostages and they held the American hostages for 444 days. ...The one hour in which they released them was the one hour in which Ronald Reagan was taking the Oath of Office ,fake,1
+3897,held_out_topic_sample,foreign-policy,President Obama went around the world and apologized for America.,fake,1
+4319,held_out_topic_sample,immigration,"Today, we have more boots on the ground near the Southwest border than at any time in our history.",real,0
+2665,held_out_topic_sample,immigration,The fact is it's not amnesty.,real,0
+2809,held_out_topic_sample,immigration,"According to Pew Research, 99 percent of the people in Afghanistan support oppressive Sharia law.",real,0
+3926,held_out_topic_sample,immigration,Every student paying out-of-state tuition actually covers more than the cost of instruction.,real,0
+39,held_out_topic_sample,immigration,Did you know US population growth is at its lowest since the Great Depression?,real,0
+1761,held_out_topic_sample,immigration,The actual deportations from the interior of the country are way down under President Obama.,real,0
+1122,held_out_topic_sample,immigration,Says Texas passed a state Dream Act before any other state.,real,0
+3198,held_out_topic_sample,immigration,"More than 50 percent of immigrants from (El Salvador, Guatemala and Honduras) use at least one major welfare program once they get here.",real,0
+4055,held_out_topic_sample,immigration,I built that border fence in San Diego...and it reduced the smuggling of people and drugs...by 90 percent.,real,0
+955,held_out_topic_sample,immigration,Says the Obama administration never responded to his 2012 letter flagging the uptick in unaccompanied children crossing the U.S.-Mexico border.,real,0
+203,held_out_topic_sample,immigration,"In 2006, Bernie Sanders voted in the House with hard-line Republicans for indefinite detention for undocumented immigrants, and then he sided with those Republicans to stand with vigilantes known as Minutemen who were taking up outposts along the border to hunt down immigrants.",real,0
+2186,held_out_topic_sample,immigration,President Barack Obama said over 20 times he did not have the legal authority to act as he did on immigration.,real,0
+2947,held_out_topic_sample,immigration,Net immigration from Mexico last year was zero. Fact-check me.,real,0
+4062,held_out_topic_sample,immigration,25 percent of federal inmates are noncitizens.,real,0
+639,held_out_topic_sample,immigration,"On immigration, the president said 22 times, 22 times, that he couldnt do what he eventually did.",real,0
+114,held_out_topic_sample,immigration,Immigrants are more fertile.,real,0
+2837,held_out_topic_sample,immigration,"We have a legal immigration system in America that accepts 1 million people a year, legally. No other country in the world even comes close to that.",real,0
+165,held_out_topic_sample,immigration,What the Arizona law does is make a state crime out of something that already is... a federal crime.,real,0
+1134,held_out_topic_sample,immigration,A million people a year come into the U.S. legally. No other country even comes close to that figure.,real,0
+1926,held_out_topic_sample,immigration,"Almost half a million people are still eligible (for DACA), particularly in the Asian-American and Pacific Islander community.",real,0
+3511,held_out_topic_sample,immigration,John Cornyn voted twice in 2013 to back Obamas amnesty plan.,fake,1
+3026,held_out_topic_sample,immigration,Says Mexico can afford to build a wall because the countrys trade deficit with America is billions of dollars.,fake,1
+1953,held_out_topic_sample,immigration,Says Sen. Ted Cruz used to be in favor of birthright citizenship but is now against it.,fake,1
+709,held_out_topic_sample,immigration,"Congressman Cicilline, when he was the mayor of Providence, espoused a sanctuary city.",fake,1
+3161,held_out_topic_sample,immigration,Why do we have automatic citizenship upon birth? Were the only country in the world that has it.,fake,1
+3066,held_out_topic_sample,immigration,If it werent for me (illegal immigration) wouldnt even be a big subject.,fake,1
+3170,held_out_topic_sample,immigration,"English ""is our national language...if it becomes official, that means in a place like New York City you can't print ballots in any other language.""",fake,1
+713,held_out_topic_sample,immigration,"Says that Mitt Romney, while he was in Arizona, said he believes the states SB 1070 immigration law should be the model for national immigration laws.",fake,1
+1355,held_out_topic_sample,immigration,"When Chuck Schumer and Marco Rubio tried to push amnesty, it was Ted Cruz who stopped them.",fake,1
+1690,held_out_topic_sample,immigration,How do Jeb Bush and Donald Trump differ on immigration? Spoiler alert: They dont.,fake,1
+4003,held_out_topic_sample,immigration,Says Mark Pryor voted to give Social Security benefits to illegal immigrants.,fake,1
+617,held_out_topic_sample,immigration,"In Florida, illegal immigration costs taxpayers nearly $4 billion (a year). This amounts to $700 for every household in Florida.",fake,1
+35,held_out_topic_sample,immigration,"Phoenix, Arizona, is the No. 2 kidnapping capital of the world.",fake,1
+3423,held_out_topic_sample,immigration,"Every illegal immigrant can be eligible for up to $36,000 to $38,000 in earned income tax credits without paying a dime in.",fake,1
+2452,held_out_topic_sample,immigration,I sponsored and was the co-sponsor of the only legislation that ever passed that had E-Verify provisions in it back in 2010 when I served in the Legislature.,fake,1
+2119,held_out_topic_sample,immigration,"There are about 350,000 people who succeed in crossing our borders illegally each year.",fake,1
+3396,held_out_topic_sample,immigration,"We know from ... the federal data, that they only stop or apprehend one out of four illegal people crossing our border.",fake,1
+895,held_out_topic_sample,immigration,"Between 2008 and 2014, criminal aliens accounted for 38 percentof all murder convictions in the five states of California, Texas, Arizona, Florida and New York.",fake,1
+3871,held_out_topic_sample,immigration,Says Iowa Gov. Terry Branstad chartered a plane to remove 124 young illegal immigrants from his state and take them back to Honduras.,fake,1
+4280,held_out_topic_sample,immigration,"The Z-visa that was offered in that Senate bill let everybody who's here illegally, other than criminals, stay here for the rest of their lives.",fake,1
+229,held_out_topic_sample,taxes,Says 51 percent of federal tax filers paid zero federal income tax.,real,0
+2745,held_out_topic_sample,taxes,Says Alex Sink supported more taxes on water and TV.,real,0
+3276,held_out_topic_sample,taxes,Says Ronald Reagan reversed his worlds largest tax cut and raised taxes when revenues did not match the expectations.,real,0
+3718,held_out_topic_sample,taxes,"Under the compromise tax agreement, 99.7% of American families will not pay 1 nickel in an estate tax.",real,0
+2202,held_out_topic_sample,taxes,"Palin ""inherited a city with zero debt, but left it with indebtedness of over $22-million.""",real,0
+656,held_out_topic_sample,taxes,"Says Mitt Romney is proposing a tax cut that gives an average of $250,000 to every millionaire in this country.",real,0
+801,held_out_topic_sample,taxes,"When oil and gas prices sent state revenues up, Palin sent ""a large share of that revenue directly back to the people of Alaska.""",real,0
+4649,held_out_topic_sample,taxes,Sen. McCain says it was not a mistake to vote against the Bush tax cuts ... but now says the tax cuts need to be made permanent.,real,0
+2131,held_out_topic_sample,taxes,A $5-a-night hotel/motel tax thats part of the transportation bill will hurt Georgias convention business by adding extra costs for large groups coming to the state.,real,0
+4734,held_out_topic_sample,taxes,Mike Martinez has voted to raise taxes and utility rates while ending free bus service for seniors.,real,0
+3832,held_out_topic_sample,taxes,Texans pay the sixth-highest property tax in the nation.,real,0
+1024,held_out_topic_sample,taxes,"Obama says McCain went to Bermuda and ""pledged to protect tax breaks for American corporations that hide their profits offshore.""",real,0
+4030,held_out_topic_sample,taxes,Says Donald Trumps tax plan gives the wealthy and corporations more than the Bush tax cuts by at least a factor of two.,real,0
+931,held_out_topic_sample,taxes,There was no surge in 501(c)(4) applications in 2010.,real,0
+833,held_out_topic_sample,taxes,Some politicians want to put new taxes on a lot of groceries.,real,0
+4553,held_out_topic_sample,taxes,"His new running mate, Congressman Ryan, put forward a plan that would let Governor Romney pay less than 1 percent in taxes each year.",real,0
+2708,held_out_topic_sample,taxes,"Says Jennifer Horn, chairwoman of the N.H. Republican Party, owes $92,000 in back taxes.",real,0
+1349,held_out_topic_sample,taxes,"Right now, we have the lowest gas tax of anywhere in the country.",real,0
+1806,held_out_topic_sample,taxes,Americans now spend 100 days out of the year working for government before we even start working for ourselves.,real,0
+1832,held_out_topic_sample,taxes,"Taxpayers earning $1 million pay an effective tax rate that is about four times what taxpayers earning $100,000 pay.",real,0
+3720,held_out_topic_sample,taxes,"If you have an investment for your child's education or own a mutual fund or a stock in a retirement plan, (Obama) is going to raise your taxes.",fake,1
+1849,held_out_topic_sample,taxes,Democrats do not have a plan for extending the Bush tax cuts.,fake,1
+3768,held_out_topic_sample,taxes,"[R]emember, the president proposed eliminating charitable deductions for higher-income taxpayers.",fake,1
+2767,held_out_topic_sample,taxes,George Allens flat tax plan would actually shrink revenues further thanthe Perry (flat tax) plan.,fake,1
+2446,held_out_topic_sample,taxes,Says John Boehner changed his position on extending Bush tax cuts.,fake,1
+2046,held_out_topic_sample,taxes,The Americans for Tax Reform pledge relates to new taxes that were going to be initiated by legislative action.,fake,1
+1551,held_out_topic_sample,taxes,"The 48, 49 percent that supports President Barack Obama are people who pay no income tax.",fake,1
+1541,held_out_topic_sample,taxes,"Mike Madigan made a fortune on tax appeals Saving his friends millions... Its an inside game played by people like Merry Marwig, Madigans hand-picked candidate. When Marwig thought her property taxes were too high she got them lowered at your expense. Saved so much she did it again. Marwig and Madigan: Profiting from the same corrupt system.",fake,1
+4257,held_out_topic_sample,taxes,On support of Gov. John Kasichs drilling tax plan,fake,1
+3068,held_out_topic_sample,taxes,"Barack Obama wants to ""restore"" the estate tax that George W. Bush ""repealed.""",fake,1
+3501,held_out_topic_sample,taxes,Claims credit for food tax reductions that previous Democrat regimes refused to make.,fake,1
+3406,held_out_topic_sample,taxes,A real result of his term is Georgia having the lowest taxes per capita of any state.,fake,1
+2413,held_out_topic_sample,taxes,"Governor Christie, his idea of jumpstarting the economy is to propose a trickle-down income tax cut last year and in his budget address this year, he stated his support for it again.",fake,1
+3442,held_out_topic_sample,taxes,"When I was Mayor of South Pasadena, we actually reduced the property taxes we collected.",fake,1
+2490,held_out_topic_sample,taxes,Says President Barack Obama has not proposed one thing that would change the fact that Warren Buffett pays a lower tax rate than his secretary.,fake,1
+523,held_out_topic_sample,taxes,"I have had to fill out FEC reports for the past six years now, and theyre much more detailed than a tax return...",fake,1
+4043,held_out_topic_sample,taxes,After the 2001 and 2003 Bush tax rate cuts ... there was more money coming into the treasury.,fake,1
+3245,held_out_topic_sample,taxes,Allowing all Bush income tax cuts to expire on Dec. 31 will amount to the largest tax increase in the history of America.,fake,1
+1709,held_out_topic_sample,taxes,Says Oregons political tax credit is something every state should have and no other state does.,fake,1
+2156,held_out_topic_sample,taxes,The reason 29 states no longer have a death tax is that the tax damaged their economic competitiveness.,fake,1
